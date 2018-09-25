@@ -1,11 +1,12 @@
-Game Setup:
+# Game Setup:
 1. Execute the application in your simulator/mobile
+
 **!!IMPORTANT!!**
 **It is important for your game to initialize to the title screen before using the tool. **
 **(The tool cannot handle the content downloading at the start of the screen, you will receive data error if you do the proxy first)**
 ![](https://user-images.githubusercontent.com/36194850/45989666-35400d00-c0af-11e8-9323-ce123d590ed1.PNG)
 
-Exveemon Setup: 
+# Exveemon Setup: 
 1. Extract the folder into a local location. 
 2. Execute Exveemon.exe
 3. If windows prompt you for permissions. Please accept. the tool launches a proxy server to listen to the game packets. 
@@ -14,7 +15,7 @@ Exveemon Setup:
 5. Press the "Capture user information" button to start the proxy server. 
 ![](https://user-images.githubusercontent.com/36194850/45989662-35400d00-c0af-11e8-9d92-95919b35e314.PNG)
 
-Mobile/Simulator Setup: 
+# Mobile/Simulator Setup: 
 1. Enable wifi/network of the device. 
 2. Connect to the same network of desktop pc. (same router/wifi) 
 3. Using the desktop PC's IP address (see appendix if you don't know how) as server and 2113 as port 
@@ -24,7 +25,7 @@ In my case:
 My PC's IP address is: 192.168.0.135
 (Disable mobile data if enabled, to ensure packets passes the proxy server) 
 
-Executing the tool: 
+# Executing the tool: 
 1. While the proxy server is waiting for packets state. 
 2. Tap the start of the game, it should start downloading your user information and the proxy server would be able to catch the information:
 [](https://user-images.githubusercontent.com/36194850/45989668-35d8a380-c0af-11e8-81ae-32b3f74a9b06.png)
@@ -36,7 +37,7 @@ Executing the tool:
 After capturing, turn-off the proxy in your mobile/simulator. I haven't tested if the game would run smoothly if the proxy is still enabled. (The proxy is not optimized for massive amounts of packets received) 
 
 
-Appendix: 
+# Appendix: 
 How to obtain your IP address:
 1. open CMD (ctrl +r, type cmd and press enter) 
 ![](https://user-images.githubusercontent.com/36194850/45989671-36713a00-c0af-11e8-871f-d681ba47bb27.PNG)
