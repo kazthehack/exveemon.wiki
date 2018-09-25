@@ -33,7 +33,6 @@ My PC's IP address is: 192.168.0.135
 # Executing the tool: 
 1. While the proxy server is waiting for packets state. 
 2. Tap the start of the game, it should start downloading your user information and the proxy server would be able to catch the information:
-
 [](https://user-images.githubusercontent.com/36194850/45989668-35d8a380-c0af-11e8-81ae-32b3f74a9b06.png)
 3. Once done, save your monster details if you wish to load it at a different time. 
 4. You can now view your monster information by clicking the navigation bar on the left side of the screen
