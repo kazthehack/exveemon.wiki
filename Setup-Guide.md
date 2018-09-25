@@ -2,7 +2,9 @@
 1. Execute the application in your simulator/mobile
 
 **!!IMPORTANT!!**
+
 **It is important for your game to initialize to the title screen before using the tool. **
+
 **(The tool cannot handle the content downloading at the start of the screen, you will receive data error if you do the proxy first)**
 ![](https://user-images.githubusercontent.com/36194850/45989666-35400d00-c0af-11e8-9323-ce123d590ed1.PNG)
 
