@@ -13,10 +13,8 @@
 2. Execute Exveemon.exe
 3. If windows prompt you for permissions. Please accept. the tool launches a proxy server to listen to the game packets. 
 4. Exveemon should initialize and display you the following screen: 
-
 ![](https://user-images.githubusercontent.com/36194850/45989661-34a77680-c0af-11e8-892b-f3ffd207f68b.PNG)
 5. Press the "Capture user information" button to start the proxy server. 
-
 ![](https://user-images.githubusercontent.com/36194850/45989662-35400d00-c0af-11e8-9d92-95919b35e314.PNG)
 
 ## Mobile/Simulator Setup: 
