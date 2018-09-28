@@ -16,7 +16,7 @@
 ![2](https://user-images.githubusercontent.com/36194850/46192279-19e23580-c32d-11e8-9cc4-7669dfd35961.PNG)
 3. Tap/Click and hold WiredSSD until modify network is shown, and select Modify Network
 ![3](https://user-images.githubusercontent.com/36194850/46192282-19e23580-c32d-11e8-8037-f2c50e2cd160.PNG)
-4. Show advanced options and put in the IP address of your PC, and the port 2113 as proxy. (*!!IMPORTANT!!* This will redirect packets of the game to Exveemon)
+4. Show advanced options and put in the IP address of your PC, and the port 2113 as proxy. Do NOT set any bypass ( *!!IMPORTANT!!* This will redirect packets of the game to Exveemon)
 ![5](https://user-images.githubusercontent.com/36194850/46192284-19e23580-c32d-11e8-964e-26de65fe3a54.PNG)
 
 
