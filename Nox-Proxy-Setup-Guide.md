@@ -19,6 +19,7 @@
 4. Show advanced options and put in the IP address of your PC, and the port 2113 as proxy. Do NOT set any bypass ( *!!IMPORTANT!!* This will redirect packets of the game to Exveemon)
 ![5](https://user-images.githubusercontent.com/36194850/46192284-19e23580-c32d-11e8-964e-26de65fe3a54.PNG)
 5. Disable and Re-enable the wifi. This ensures that the proxy settings are set correctly. (Thanks @fahddzul)
+
 ![5 5](https://user-images.githubusercontent.com/36194850/46511753-f23a2280-c882-11e8-8ef8-550762c10ca4.png)
 
 
