@@ -1,4 +1,4 @@
 To check if you have correctly set the proxy right, please use the table below.
 
-![001](https://user-images.githubusercontent.com/36194850/46590051-fd8b8900-cae2-11e8-9659-1ab33233cb47.PNG)
+![001](https://user-images.githubusercontent.com/36194850/46590073-3166ae80-cae3-11e8-9144-ccac608296c6.PNG)
 
