@@ -12,9 +12,13 @@
 1. Enable wifi/network of the device. 
 2. Connect to the same network of desktop pc. (same router/wifi) 
 3. Exveemon should display the IP Address and the port you need to set in your phone/emulator
+
 Exveemon:
+
 ![](https://user-images.githubusercontent.com/36194850/48301058-5f943f80-e522-11e8-9405-234da0e11664.png)
-Mobile/Emulator Proxy Settings: 
+
+Mobile/Emulator Proxy Settings:
+ 
 ![07](https://user-images.githubusercontent.com/36194850/48301131-a2a2e280-e523-11e8-885b-bc0d00c58fe3.png)
 
 In my case: 
