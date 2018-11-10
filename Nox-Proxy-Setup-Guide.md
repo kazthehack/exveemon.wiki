@@ -1,5 +1,5 @@
 ## Nox Proxy Setup
-1. Open the settings application
+1. Open the settings application   
 ![1](https://user-images.githubusercontent.com/36194850/46192278-19499f00-c32d-11e8-83b1-46e78dd33d09.PNG)
 2. Tap/Click Wifi Settings                                                    
 ![2](https://user-images.githubusercontent.com/36194850/46192279-19e23580-c32d-11e8-9cc4-7669dfd35961.PNG)
