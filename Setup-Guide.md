@@ -1,17 +1,8 @@
-## Game Setup:
-1. Execute the application in your simulator/mobile
-
-**!!IMPORTANT!!**
-
-**It is important for your game to initialize to the title screen before using the tool.**
-
-**(The tool cannot handle the content downloading at the start of the screen, you will receive data error if you do the proxy first)**
-![](https://user-images.githubusercontent.com/36194850/45989666-35400d00-c0af-11e8-9323-ce123d590ed1.PNG)
-
 ## Exveemon Setup: 
 1. Extract the folder into a local location. 
 2. Execute Exveemon.exe
-3. If windows prompt you for permissions. Please accept. the tool launches a proxy server to listen to the game packets. 
+3. If windows prompt you for permissions. Click Accept
+![](https://user-images.githubusercontent.com/36194850/48299096-2bf5ed00-e503-11e8-8cbf-052b6add8605.PNG)
 4. Exveemon should initialize and display you the following screen: 
 ![](https://user-images.githubusercontent.com/36194850/45989661-34a77680-c0af-11e8-892b-f3ffd207f68b.PNG)
 5. Press the "Capture user information" button to start the proxy server. 
@@ -37,8 +28,9 @@ My PC's IP address is: 192.168.0.135
 
 ![](https://user-images.githubusercontent.com/36194850/45989665-35400d00-c0af-11e8-8053-3e8d10a80768.PNG)
 
-**!!IMPORTANT!!!**
-After capturing, turn-off the proxy in your mobile/simulator. I haven't tested if the game would run smoothly if the proxy is still enabled. (The proxy is not optimized for massive amounts of packets received) 
+Notes:
+After capturing, save your user information for later use. 
+Do not use exveemon during gameplay, as the game sends fragments your monster list. These fragments would overwrite what the exveemon initially captured.
 
 
 ## Appendix: 
