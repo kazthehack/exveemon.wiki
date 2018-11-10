@@ -12,15 +12,17 @@
 1. Enable wifi/network of the device. 
 2. Connect to the same network of desktop pc. (same router/wifi) 
 3. Exveemon should display the IP Address and the port you need to set in your phone/emulator
+Exveemon:
 ![](https://user-images.githubusercontent.com/36194850/48301058-5f943f80-e522-11e8-9405-234da0e11664.png)
-![](https://user-images.githubusercontent.com/36194850/45989667-35d8a380-c0af-11e8-9d6d-652307119ee2.PNG)
+Mobile/Emulator Proxy Settings: 
+![07](https://user-images.githubusercontent.com/36194850/48301131-a2a2e280-e523-11e8-885b-bc0d00c58fe3.png)
 
 In my case: 
-My PC's IP address is: 192.168.0.135
+My PC's IP address is: 192.168.0.105
 (Disable mobile data if enabled, to ensure packets passes the proxy server) 
 
 # Executing the tool: 
-1. While the proxy server is waiting for packets state. Try to visit www.google.com if the URL would show up in exveemon. (This would mean that the proxy has been setup correctly)
+1. While the proxy server is waiting for packets state. Try to visit www.google.com in your mobile/emulator's browser if the URL (https://www.google.com/) would show up in exveemon, this would mean that the proxy has been setup correctly.
 2. Tap the start of the game, it should start downloading your user information and the proxy server would be able to catch the information:
 ![](https://user-images.githubusercontent.com/36194850/45989668-35d8a380-c0af-11e8-81ae-32b3f74a9b06.png)
 3. Once done, save your monster details if you wish to load it at a different time. 
